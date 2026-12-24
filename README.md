@@ -5,12 +5,12 @@ Here are my solutions to various LeetCode problems.
 Profile:
 https://leetcode.com/u/Davidand1/
 
-Submissions This Week: 1
+Submissions This Week: 2
 
 Total Submissions: 40ß
 
-Easy:23
-cpp: 23
+Easy:24
+cpp: 24
 
 Medium: 17
 cpp: 17
